@@ -1,0 +1,22 @@
+:root{color-scheme:light;--bg:#fbfbf8;--ink:#17203f;--soft:#4d5675;--card:#fff;--line:#d9dce6;--blue:#23357a;--on:#fff;--sun:#f4b32e;--leaf:#1f7a55;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#10162e;--ink:#eef0f8;--soft:#b3bbd6;--card:#19213f;--line:#313b63;--blue:#2b3f8f;--leaf:#62c79b}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#10162e;--ink:#eef0f8;--soft:#b3bbd6;--card:#19213f;--line:#313b63;--blue:#2b3f8f;--leaf:#62c79b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.55 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 .6rem}
+h1{font-size:clamp(2.3rem,7vw,4.2rem)}h2{font-size:clamp(1.6rem,4vw,2.4rem)}
+.w{max-width:1040px;margin:auto;padding:0 1.2rem}section{padding:3.5rem 0}
+nav{display:flex;flex-wrap:wrap;gap:1rem;padding-block:1rem;align-items:center}nav b{margin-right:auto}nav a{color:var(--ink)}
+.hero{background:var(--blue);color:var(--on)}.hero .w{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:center}
+.strip{height:14px;background:repeating-linear-gradient(90deg,var(--sun) 0 40px,#1f7a55 40px 64px,#fff 64px 70px,#23357a 70px 100px)}
+.btn{display:inline-block;background:var(--sun);color:#17203f;border:0;border-radius:6px;padding:.75rem 1.2rem;font:600 1rem "Source Sans 3",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.alt{background:transparent;color:inherit;border:2px solid currentColor}
+.box{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:1.4rem}
+.num{font:800 4rem "Bricolage Grotesque",sans-serif;color:var(--leaf)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.price{font:800 1.6rem "Bricolage Grotesque",sans-serif}
+.pick{border:3px solid var(--sun)}
+ol.steps{padding-left:1.3rem}ol.steps li{margin-bottom:.8rem}
+input,select{width:100%;padding:.7rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;margin:.2rem 0 .8rem}
+details{border-bottom:1px solid var(--line);padding:.8rem 0}summary{font-weight:600;cursor:pointer}
+footer{border-top:1px solid var(--line);color:var(--soft);padding:2rem 0}

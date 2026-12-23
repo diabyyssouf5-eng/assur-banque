@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Assur’Banque du Temps</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+<nav class="w"><b>Assur’Banque du Temps</b></nav>
+<section class="w">
+<div>
+<h1>Le temps que vous donnez vous sera rendu.</h1>
+<p>Une assurance-assistance solidaire : chaque heure d’aide offerte à un autre assuré est créditée sur votre Compte-Temps, pour le jour où vous en aurez besoin. Projet en préparation en Côte d’Ivoire.</p>
+<a class="btn" href="#inscription">Me préinscrire</a> <a class="btn alt" href="#formules">Voir les formules</a>
+</div>
+<div class="box">
+<h3>Essayez le Compte-Temps</h3>
+<div class="num" id="h" aria-live="polite">0 h</div>
+<p id="m">Aidez un voisin pour créditer votre première heure.</p>
+<button class="btn" id="give">J’aide 1 heure</button> <button class="btn alt" id="get">J’utilise 1 heure</button>
+</div>
+</section>
+</header>
+<div class="strip"></div>
+<main class="w">
+<section>
+<h2>Trois piliers, une protection</h2>
+<div class="grid">
+<div><h3>Une cotisation accessible</h3><p>Dès 3 000 FCFA par mois, elle ouvre droit aux garanties de votre contrat.</p></div>
+<div><h3>Un Compte-Temps personnel</h3><p>1 heure d’aide rendue = 1 heure créditée, jusqu’à 200 heures par an. Ces heures ne sont pas convertibles en argent.</p></div>
+<div><h3>Des professionnels en relais</h3><p>Quand le réseau de bénévoles ne suffit pas, l’assureur mandate un prestataire agréé.</p></div>
+</div>
+</section>
+<section id="formules">
+<h2>Choisissez votre formule</h2>
+<p>Capital garanti au maximum, carence de 3 mois.</p>
+<div class="grid">
+<div class="box"><h3>Essentielle</h3><div class="price">3 000 F<small>/mois</small></div><p>Jusqu’à 3 000 000 FCFA</p><p>2 h d’assistance par mois, réseau de bénévoles, assistance téléphonique 7j/7.</p></div>
+<div class="box pick"><h3>Standard</h3><div class="price">5 000 F<small>/mois</small></div><p>Jusqu’à 5 000 000 FCFA</p><p>4 h par mois, aides d’urgence, 1 visite infirmière et 2 transports médicaux par an.</p></div>
+<div class="box"><h3>Premium</h3><div class="price">10 000 F<small>/mois</small></div><p>Jusqu’à 10 000 000 FCFA</p><p>8 h par mois, aide-ménagère (4/an), infirmier (3/an), transport plafonné, suivi après hospitalisation.</p></div>
+<div class="box"><h3>Senior / Dépendance</h3><div class="price">15 000 à 20 000 F<small>/mois</small></div><p>Jusqu’à 20 000 000 FCFA</p><p>Assistance renforcée, suivi infirmier quotidien, téléassistance, accompagnement en cas d’immobilisation.</p></div>
+</div>
+</section>
+<section class="grid">
+<div><h2>Votre parcours</h2>
+<ol class="steps">
+<li><b>Souscrire</b> en agence ou sur l’application.</li>
+<li><b>Patienter</b> 3 à 6 mois selon la garantie, tout en déposant déjà des heures.</li>
+<li><b>Aider</b> comme bénévole certifié et créditer votre compte.</li>
+<li><b>Déclarer un besoin</b> par application, téléphone ou agence : la procédure démarre sous 48 h ouvrées.</li>
+<li><b>Être accompagné</b> par un bénévole ou un professionnel.</li>
+<li><b>Renouveler</b> et reconstituer vos heures.</li>
+</ol></div>
+<div><h2>L’aide proposée</h2>
+<p><b>Par les bénévoles :</b> courses, visites et promenades, soutien moral, démarches simples, ménage léger, accompagnement aux rendez-vous médicaux.</p>
+<p><b>Par les professionnels :</b> transport médical non urgent, infirmier à domicile, suivi après hospitalisation, aide-ménagère, téléassistance 24h/24 (Senior), immobilisation de plus de 7 jours. Selon la formule.</p></div>
+</section>
+<section>
+<h2>Des bénévoles de confiance</h2>
+<p>Pour intervenir, il faut être majeur et assuré actif, présenter un certificat médical de moins de 3 mois, suivre 8 heures de formation en ligne, signer la charte et n’avoir eu ni sanction ni plainte depuis 24 mois. Chaque heure est validée par les deux personnes.</p>
+<details><summary>Puis-je recevoir de l’argent à la place de mes heures ?</summary><p>Non. Une heure reste une heure de service.</p></details>
+<details><summary>Et si aucun bénévole n’est disponible ?</summary><p>Un prestataire professionnel prend le relais, dans les limites de votre contrat.</p></details>
+<details><summary>Puis-je souscrire aujourd’hui ?</summary><p>Pas encore. La commercialisation dépend de l’agrément réglementaire.</p></details>
+</section>
+<section class="grid" id="inscription">
+<div><h2>Préinscription</h2><p>Formulaire de démonstration : rien n’est envoyé ni enregistré.</p></div>
+<form class="box" id="f">
+<label>Nom complet<input required></label>
+<label>Téléphone<input type="tel" required></label>
+<label>Formule<select><option>Essentielle</option><option selected>Standard</option><option>Premium</option><option>Senior / Dépendance</option></select></label>
+<button class="btn">Tester la préinscription</button>
+<p id="ok" role="status"></p>
+</form>
+</section>
+<section class="box">
+<h2>Compagnies d’assurance et partenaires</h2>
+<p>Vous souhaitez étudier le projet ? Contactez son porteur, Seydou Coulibaly.</p>
+<p><a class="btn" href="mailto:seydou.coulibaly@menko-ci.com">Écrire un e-mail</a> <a class="btn alt" href="tel:+2250505070444">+225 05 05 07 04 44</a></p>
+</section>
+</main>
+<footer><div class="w">Assur’Banque du Temps, projet en préparation. Les formules et garanties présentées sont indicatives et ne constituent pas une offre d’assurance.</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
